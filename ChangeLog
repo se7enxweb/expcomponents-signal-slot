@@ -1,3 +1,15 @@
+1.2.2 - Tuesday 15 December 2026
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+- Updated: The component is tested on PHP 7.4 to 8.6. The test suite passes on
+  PHP 8.6 with every deprecation, notice and warning turned into an error, and
+  every file in src/ and tests/ passes php -l on PHP 7.4, 8.0 and 8.6. The CI
+  workflow runs on PHP 8.6.
+- Added: README.md section "PHP 8.6 compatibility": what was checked, what
+  changed, and where problems could still come up.
+- Updated: No code change was needed for PHP 8.6; the component already runs
+  without deprecations.
+
 1.2.1 - Friday 6 November 2026
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
